@@ -1,9 +1,15 @@
-El `Árbol Binario de Búsqueda (BST)` es una estructura de datos jerárquica en la que cada nodo sigue una regla clave:
+Un `Árbol Binario de Búsqueda (BST)` es una estructura de datos jerárquica que facilita la organización de información de manera eficiente. El cual se caracteriza por la siguiente propiedad fundamental para cada **nodo**:
 
-* Los valores en el subárbol izquierdo son menores que el nodo raíz.
+* El subárbol izquierdo tienen valores menores que el nodo.
+* El subárbol derecho tienen valores mayores que el nodo.
 
-* Los valores en el subárbol derecho son mayores que el nodo raíz.
+Esta estructura asegura que las operaciones de búsqueda, inserción y eliminación sean rápidas y eficaces.
 
-Esta organización permite realizar búsquedas, inserciones y eliminaciones de manera eficiente con una complejidad de tiempo promedio de $O(\log n)$, si el árbol está balanceado. Los árboles binarios de búsqueda son fundamentales en muchos algoritmos y aplicaciones, como la indexación de bases de datos y estructuras de búsqueda rápida en memoria.
+### 🏗️ Componentes
+Un BST está compuesto por nodos, y cada nodo tiene varios elementos fundamentales:
 
-Este proyecto implementa un BST básico con operaciones esenciales, tales como insertar nodos, buscar elementos y recorrer el árbol en diferentes órdenes. Es una base ideal para entender el funcionamiento de los árboles binarios y para proyectos que requieran una estructura de datos eficiente.
+* `Value`: El valor que almacena el nodo.
+* `Root Node`: El nodo principal del árbol, desde donde se derivan todos los demás nodos. Es el punto de inicio del árbol.
+* `Leaf Node`: Los nodos que están al final de las ramas del árbol y no tienen hijos, es decir, no se conectan a ningún otro nodo más.
+* `Left Node`: Los nodos en el subárbol izquierdo, que contienen valores siempre menores que el valor del `Root Node`.
+* `Right Node`: Los nodos en el subárbol derecho, que contienen valores siempre mayores que el valor del `Root Node`.
