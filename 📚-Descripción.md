@@ -1,11 +1,11 @@
-Un `Árbol Binario de Búsqueda (BST)` es una estructura de datos jerárquica que facilita la organización de información de manera eficiente. El cual se caracteriza por la siguiente propiedad fundamental para cada **nodo**:
+Un `Árbol Binario de Búsqueda (BST)` es una estructura de datos jerárquica que organiza la información de manera eficiente, donde cada nodo tiene como máximo dos hijos. Esta característica permite almacenar datos de forma ordenada, facilitando la organización de información de manera eficiente, siguiendo estas propiedades para cada `nodo`:
 
 * El subárbol izquierdo tienen valores menores que el nodo.
 * El subárbol derecho tienen valores mayores que el nodo.
 
 Esta estructura asegura que las operaciones de búsqueda, inserción y eliminación sean rápidas y eficaces.
 
-<img src="https://github.com/Bryannsss140101/BinarySearchTree/blob/main/img/bst-img.png" alt="BST" width="300"/>
+<img src="https://github.com/Bryannsss140101/BinarySearchTree/blob/main/img/bst-img.png" alt="BST" width="350"/>
 
 ### 🏗️ Componentes
 Un BST está compuesto por nodos, y cada nodo tiene varios elementos fundamentales:
