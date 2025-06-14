@@ -78,7 +78,7 @@ Las siguientes funciones permiten trabajar de manera eficiente con un `Árbol Bi
 
 ### 📊 **Complejidad**
 
-| Función         | Mejor caso    | Peor caso     | Complejidad    |
+|⚙️**Función**    | ✔️ **Mejor caso** |❌ **Peor caso** |🔢 **Complejidad**  |
 |-----------------|---------------|---------------|----------------|
 | `insert`        | O(log n)      | O(n)          | O(log n) / O(n)|
 | `search`        | O(log n)      | O(n)          | O(log n) / O(n)|
