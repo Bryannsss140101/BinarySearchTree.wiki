@@ -75,3 +75,15 @@ Las siguientes funciones permiten trabajar de manera eficiente con un `Árbol Bi
     inorder(node->right);
     std::cout << node->data << " ";
   }
+
+### 📊 **Complejidad**
+
+| Función         | Mejor caso    | Peor caso     | Complejidad    |
+|-----------------|---------------|---------------|----------------|
+| `insert`        | O(log n)      | O(n)          | O(log n) / O(n)|
+| `search`        | O(log n)      | O(n)          | O(log n) / O(n)|
+| `size`          | O(1)          | O(n)          | O(n)           |
+| `height`        | O(1)          | O(n)          | O(n)           |
+| `inorder`       | O(n)          | O(n)          | O(n)           |
+| `preorder`      | O(n)          | O(n)          | O(n)           |
+| `postorder`     | O(n)          | O(n)          | O(n)           |
