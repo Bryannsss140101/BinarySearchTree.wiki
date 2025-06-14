@@ -13,3 +13,5 @@ Un BST está compuesto por nodos, y cada nodo tiene varios elementos fundamental
 * `Leaf Node`: Los nodos que están al final de las ramas del árbol y no tienen hijos, es decir, no se conectan a ningún otro nodo más.
 * `Left Node`: Los nodos en el subárbol izquierdo, que contienen valores siempre menores que el valor del `Root Node`.
 * `Right Node`: Los nodos en el subárbol derecho, que contienen valores siempre mayores que el valor del `Root Node`.
+
+![Logo del proyecto](https://github.com/Bryannsss140101/BinarySearchTree/img/bst-img.png)
