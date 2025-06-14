@@ -14,4 +14,4 @@ Un BST está compuesto por nodos, y cada nodo tiene varios elementos fundamental
 * `Left Node`: Los nodos en el subárbol izquierdo, que contienen valores siempre menores que el valor del `Root Node`.
 * `Right Node`: Los nodos en el subárbol derecho, que contienen valores siempre mayores que el valor del `Root Node`.
 
-<img src="https://github.com/Bryannsss140101/BinarySearchTree/blob/main/img/bst-img.png" alt="BST" width="400" height="300" style="border: 2px solid black;" />
+<img src="https://github.com/Bryannsss140101/BinarySearchTree/blob/main/img/bst-img.png" alt="BST" width="300"/>
