@@ -76,7 +76,9 @@ Las siguientes funciones permiten trabajar de manera eficiente con un `Árbol Bi
     std::cout << node->data << " ";
   }
 
-### 📊 **Complejidad**
+### 📊 **Complejidad Algorítmica**
+
+La complejidad de las operaciones en un `Árbol Binario de Búsqueda (BST)` depende de si el árbol esta balanceado o no.
 
 |⚙️**Función**    | ✔️ **Mejor caso** |❌ **Peor caso** |🔢 **Complejidad**  |
 |-----------------|---------------|---------------|----------------|
