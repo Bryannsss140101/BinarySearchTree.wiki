@@ -7,7 +7,7 @@ Esta estructura asegura que las operaciones de búsqueda, inserción y eliminaci
 
 <img src="https://github.com/Bryannsss140101/BinarySearchTree/blob/main/img/bst-img.png" alt="BST" width="350"/>
 
-### 🏗️ Componentes
+🏗️ Componentes
 Un BST está compuesto por nodos, y cada nodo tiene varios elementos fundamentales:
 
 * `Value`: El valor que almacena el nodo.
