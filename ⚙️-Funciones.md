@@ -1,4 +1,3 @@
-# ⚙️ Funciones
 Las siguientes funciones permiten trabajar de manera eficiente con un `Árbol Binario de Búsqueda (BST)`. Cada función está diseñada para facilitar la manipulación y consulta de los datos almacenados en el árbol.
 
 * `insert` - Inserta un nodo en el árbol
